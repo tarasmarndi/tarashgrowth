@@ -13,4 +13,4 @@ The original case studies remain:
 - case-study-local-brand.html
 - case-study-seo.html
 
-Screenshot assets are stored in assets/projects/.
+Screenshot assets are stored in projects/.
