@@ -121,7 +121,3 @@ footer{padding:22px 8%;display:flex;justify-content:space-between;color:var(--mu
   #performance .performance-metrics{grid-template-columns:1fr !important}
   #performance .performance-metric{min-height:150px !important}
 }
-
-/* Project screenshot galleries */
-.project-grid .project-card .project-image{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#e9edf2;cursor:zoom-in}
-.project-info{padding:15px 17px 18px}.project-info h3{margin:0 0 7px}.project-info a{font-size:.88rem;color:#2457d6;font-weight:700;text-decoration:none;overflow-wrap:anywhere}.project-info a:hover{text-decoration:underline}.no-link{font-size:.84rem;color:#7b8792}
