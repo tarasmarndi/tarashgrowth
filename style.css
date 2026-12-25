@@ -9,7 +9,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-s
 .hero-inner{max-width:1050px}
 .eyebrow{font-size:.7rem;letter-spacing:.16em;font-weight:700;color:#769d2f;margin:0 0 16px}.hero .eyebrow{color:var(--accent)}
 h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.12;letter-spacing:-.045em}
-h1{font-size:clamp(2.7rem,5.3vw,5rem);max-width:900px;margin:18px 0 20px;font-weight:800}
+h1{font-size:clamp(2.25rem,4.2vw,3.8rem);max-width:900px;margin:18px 0 20px;font-weight:800;line-height:1.12}
 h1 span{color:var(--accent)}
 h2{font-size:clamp(2.2rem,4.2vw,3.7rem);margin:12px 0 32px}
 h3{font-size:1.3rem}
